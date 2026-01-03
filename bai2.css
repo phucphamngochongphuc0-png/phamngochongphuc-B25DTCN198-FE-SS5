@@ -1,0 +1,21 @@
+.clinic-footer {
+  background: #7fbaf5; 
+  color: white;        
+  font-family: "Courier New", Courier, monospace; 
+
+  width: 760px;   
+  margin: 30px auto;   
+  text-align: center;
+  padding: 16px 20px;
+  box-sizing: border-box;
+}
+
+.clinic-footer p {
+  margin: 4px 0;
+}
+
+
+.clinic-footer a {
+  color: #0000ee;            
+  text-decoration: underline;
+}

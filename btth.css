@@ -1,0 +1,96 @@
+
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eaf6ff; 
+  color: #111;
+}
+
+#nha{
+  margin: 0;
+  background: #0789c7;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0 8px;
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#nha + p{
+  margin: 0;
+  background: #0789c7;
+  color: #fff;
+  text-align: center;
+  padding: 0 0 18px;
+  font-size: 18px;
+}
+
+h2{
+  margin: 22px 20px 10px;
+  color: #0b5f8a;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+p{
+  margin: 0 20px 14px;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+p i{
+  color: #1e90ff;
+  font-style: italic;
+  font-weight: 600;
+}
+
+body > p:nth-of-type(6),
+body > p:nth-of-type(6) i{
+  color: #d40000;
+  font-style: italic;
+  font-weight: 500;
+}
+
+ul{
+  margin: 10px 20px 18px;
+  padding: 0;
+  list-style: none;
+}
+
+ul li{
+  margin: 6px 0;
+  font-size: 18px;
+  line-height: 1.4;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+ul li::before{
+  content: "🦷";
+  line-height: 1.2;
+}
+
+a{
+  display: inline-block;
+  margin: 0 20px 20px;
+  font-size: 20px;
+  font-weight: 800;
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+body::after{
+  content: "© 2025 Nha Khoa Rikkei";
+  display: block;
+  margin-top: 24px;
+  background: #0789c7;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 44px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}

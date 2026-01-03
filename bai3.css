@@ -1,0 +1,48 @@
+.services{
+  background:#f4f4f9 !important;
+  width: 860px;
+  margin: 30px auto;
+  padding: 8px 22px 8px !important; 
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.services h2{
+  margin: 0 !important;
+  text-align: center;
+  color:#1e90ff;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1 !important;
+  letter-spacing: -1px; 
+}
+
+.services-sub{
+  margin: 0 0 6px !important; 
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.05 !important;
+  color:#333;
+}
+
+.services-list{
+  list-style: none;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.services-list li{
+  margin: 2px 0 !important;   
+  font-size: 16px;
+  line-height: 1.1 !important; 
+  color:#222;
+}
+
+.services-list .strike{
+  text-decoration: line-through;
+  color:#666;
+}
+
+.services-list .bold{
+  font-weight: 700;
+}

@@ -1,0 +1,24 @@
+.clinic-header {
+  background: #1eff29;   
+  color: black;         
+  width: 720px;         
+  margin: 30px auto;     
+  text-align: center;
+  padding: 18px 20px 14px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.clinic-header h1 {
+  margin: 0;
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.clinic-header p {
+  margin: 10px 0 0;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.2;
+}

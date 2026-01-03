@@ -1,0 +1,72 @@
+.doctor-section{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.blue-title{
+  color: #1e90ff;      /* màu tiêu đề theo đề */
+  font-size: 40px;
+  font-weight: 800;
+  margin: 18px 0;
+}
+
+/* Khung chứa bác sĩ giống hình */
+.doctor-card{
+  width: 760px;
+  margin: 0 auto 24px;
+  padding: 20px 0 16px;
+  box-sizing: border-box;
+}
+
+/* Hover vào ảnh => nền đổi sang #e6f7ff */
+.doctor-photo{
+  width: 100%;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+
+.doctor-photo:hover{
+  background: #e6f7ff; /* màu nền hover theo đề */
+}
+
+.doctor-photo img{
+  width: 210px;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.doctor-name{
+  color: #1e90ff;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 14px 0 6px;
+}
+
+.doctor-desc{
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Danh sách dịch vụ căn giữa, không chấm */
+.service-list-center{
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 18px;
+}
+
+.service-list-center li{
+  margin: 10px 0;
+  font-size: 22px;
+  color: #222;
+}
+
+.line{
+  width: 60%;
+  margin: 25px auto 0;
+  border: none;
+  border-top: 3px solid #ddd;
+}
